@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Responsive preview | VietChronicle</title>
+<style>
+body{background:#f2ede5;font:16px system-ui;color:#34251c;margin:20px}
+main{display:flex;flex-wrap:wrap;gap:24px}
+iframe{display:block;border:0;box-shadow:0 2px 16px #40261024;margin-top:12px}
+section{max-width:100%;overflow:auto;padding:6px}
+a{color:#962f20}
+</style>
+<a href="./">← VietChronicle</a>
+<main>
+<section><label>Phone width <select><option>320</option><option>360</option><option selected>390</option><option>430</option></select> px</label>
+<iframe width="390" height="844" src="index.html" title="Phone"></iframe></section>
+<section><label>Tablet width <select><option>680</option><option selected>768</option><option>820</option><option>1024</option></select> px</label>
+<iframe width="768" height="1024" src="index.html" title="Tablet"></iframe></section>
+</main>
+<script>
+for(const section of document.querySelectorAll('section')){
+ const field=section.querySelector('select')
+ field.onchange=()=>section.querySelector('iframe').width=field.value
+ field.onchange()
+}
+</script>
+</html>
