@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VietChronicle — Vietnam Through Time</title>
+<meta name="description" content="Explore Vietnamese history through an illustrated timeline, portraits, heritage sites and cultural traditions.">
+<link rel="icon" href="mark.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" media="print" onload="this.media='all'">
+<script defer src="stories.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6"/></symbol>
+<symbol id="save" viewBox="0 0 24 24"><path d="M5 4q0-2 2-2h10q2 0 2 2v18l-7-5-7 5z"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a href="#home" class="brand"><img src="mark.svg" width="41" height="41" alt="">VietChronicle</a>
+<nav id="nav"><a href="#home">Home</a><a href="#timeline">Timeline</a><a href="#people">People</a><a href="#places">Places</a><a href="#culture">Culture</a></nav>
+<div class="tools"><a href="#find" aria-label="Search"><svg><use href="#search"/></svg></a><a href="#saved" aria-label="Saved stories"><svg><use href="#save"/></svg></a>
+<button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button></div>
+</div></header>
+<main tabindex="-1">
+<div id="landing">
+<section class="hero"><div class="wrap">
+<div class="label">Vietnamese history &amp; culture</div>
+<h1>Vietnam<br><em>Through Time</em></h1>
+<p>Discover the people, places, and turning points that shaped Vietnam over two thousand years.</p>
+<a class="cta" href="#timeline">Explore the timeline <svg><use href="#arrow"/></svg></a>
+</div></section>
+<section class="wrap featured"><div class="row"><h2>Featured stories</h2><span class="line"></span>
+<button aria-label="Previous stories" data-step="-1"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+<button aria-label="Next stories" data-step="1"><svg><use href="#arrow"/></svg></button></div>
+<div id="cards" aria-live="polite"></div></section>
+</div>
+<section class="wrap" id="page" hidden></section>
+<noscript>Please enable JavaScript to browse the collection.</noscript>
+</main>
+<footer><div class="wrap">VietChronicle <span>AI illustrations are artistic interpretations.</span><a href="https://github.com/cryptofundsasia-code/history">GitHub ↗</a></div></footer>
+</body></html>
